@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Inline+One:ital@0;1&display=swap');
+
+body{
+background-color: #121212;
+  color:white;
+font-family: Arial, sans-serif;
+text-align:center;
+}
+h1 {font-family: "Alumni Sans Inline One", sans-serif; font-size: 64px; font-weight: 400;}
+nav ul{ list-style: none; padding:0; }
+a{color: white; margin: 0 10px;}
+a:hover { color:lightgreen; }
+
+button{background:white; color:black; border:0; padding:10px 20px; cursor:pointer;}
+button:hover{ background: lightgreen; }
+footer {margin-top:50px; font-size:13px;}
+.p1{color:tomato; font-style: italic;}
+.p2 { color: skyblue; font-weight:bold;}
+.p3{ color:gold; text-decoration:underline; }
+header{ background:#1c1c1c; padding:10px; border-bottom:1px solid #333; }
+h1{ margin:0; }
+
+nav ul{ display:flex; justify-content:center; gap:15px; }
+a{ text-decoration:none; }
+
+main{ max-width:700px; margin:25px auto; }
+.box{ background:#1e1e1e; border:1px solid #333; padding:20px; margin:20px 0; border-radius:6px; }
+img{ border-radius:6px; max-width:100%; }
+
+footer{ padding:15px; border-top:1px solid #333; color:#aaa; }
